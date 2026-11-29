@@ -1,3 +1,4 @@
+import 'package:animations_full_course/animated%20_builder/home_builder_page.dart';
 import 'package:animations_full_course/counter_screen.dart';
 import 'package:animations_full_course/foo_transition/home_screen.dart';
 import 'package:animations_full_course/foo_transition/remove_dispose_listner.dart';
@@ -27,6 +28,11 @@ class _HomePageState extends State<HomePage> {
               const SizedBox(height: 20),
               _containerWidget(),
               const Spacer(),
+              PushPageButton(
+                page: HomeBuilderPage(),
+                pageName: "Animation Builder",
+              ),
+              const SizedBox(height: 20),
               PushPageButton(
                 page: RemoveDisposeListner(),
                 pageName: "Remove and Dispose Screen",
