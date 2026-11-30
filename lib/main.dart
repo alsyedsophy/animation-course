@@ -1,5 +1,6 @@
 // import 'package:animations_full_course/examples/rotation/animation_rotate_screen.dart';
-import 'package:animations_full_course/examples/rotation/rotation_transition_screen.dart';
+// import 'package:animations_full_course/examples/opacity/animated_opacity_widget.dart';
+import 'package:animations_full_course/examples/opacity/fade_transition_eidget.dart';
 // import 'package:animations_full_course/home_page.dart';
 import 'package:flutter/material.dart';
 
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
       title: 'Animation',
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.blue)),
       debugShowCheckedModeBanner: false,
-      home: RotationTransitionScreen(),
+      home: FadeTransitionEidget(),
     );
   }
 }
